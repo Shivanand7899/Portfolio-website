@@ -1,0 +1,443 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    transition: 1s;
+    scroll-behavior: smooth;
+}
+.header-1{
+    height: 100vh;
+    width: 100%;
+    background-color: #cbd6e0;
+    background-image: url(./assests3/main2.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+ .header-nav{
+    height: 15%;
+    width: 99.8%;
+    /* background-color: aqua;  */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid black;   
+    border-radius: 20px;
+}
+
+.logo{
+    height: 100%;
+    border-radius: 50%;
+}
+.nav-ul{
+    height: 90%;
+    width: 95%;
+    /* background-color: palegreen; */
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.Home,.About,.Skills,.MyProjects,.Contacts{
+    list-style: none;
+    color: #0066ff;
+}
+a{
+    text-decoration: none;
+} 
+.main-class{
+    height: 85%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    font-size: 30px;  
+}
+.hero-content {
+  transform: translateX(-120px); 
+  color: white;
+}
+.hero-title {
+  font-size: 48px;
+  text-align: center;
+  text-shadow: 20px 20px 20px  rgba(193, 106, 19, 0.25);
+}
+
+.hero-subtitle {
+  font-size: 20px;
+  margin-top: 10px;   
+  text-align: center;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.25);
+}
+
+.section-1{
+    height: 60%;
+    width: 100%;
+    background-color:  #f8fafc;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.p-1{
+    text-align: center;
+}
+.div-1{
+    height: 90%;
+    width: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.section-1-div1{
+    height: 400px;
+    width: 600px;
+    font-size: larger;
+    line-height: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.section-1-div2>img{
+    height: 300px;
+    width: 300px;
+    border-radius: 20%;
+}
+ .section-2{
+    height: 100vh;
+    /* background-color:beige; */
+    background-image: url(./assests3/Skills2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.p-3{
+    font-style: oblique;
+    font-size: xx-large;
+}
+.div-2{
+    height: 95%;
+    width: 100%;
+   
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    
+}
+.article{
+    height: 70%;
+    width: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+   
+    
+}
+.article:hover{
+    /* background-color: rgb(223, 222, 230); */
+    border-radius: 20px;
+    transform: translatey(-45px);
+    box-shadow: 1px 1px 30px black;
+}
+.top-div{
+    height: 60%;
+    width: 80%;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: transparent;
+}
+:hover>.top-div{
+    /* color: black; */
+    /* color: #475569; */color: #000000;
+
+    display: flex;
+    justify-content: center;
+   
+}
+.ul-2{
+    font-size: 20px;
+    list-style: none;
+    line-height: 40px;
+    text-align: center;
+}
+.bottom-div{
+    height: 30%;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.image{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -100px;
+}
+:hover>.bottom-div>.image{
+    margin: 0;
+}
+.bottom-h1{
+    font-size: large;
+    text-align: center;
+}
+:hover>.bottom-div>.bottom-div-h1{
+    color: red;
+    margin-top: -450px;
+} 
+
+.section-3{
+    height: 100%;
+    width: 100%;
+    
+}
+.pro{
+    text-align: center;
+}
+.my-div-1{
+    height: 600px;
+     display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+    
+}
+.sub-div1{
+    height: 190px;
+    width: 90%;
+    display: flex;
+    align-items: center;
+}
+.sub-div2{
+    height: 190px;
+    width: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+.sub-div1-a{
+    font-size: 30px;
+    font-style: oblique;
+    color: black;
+}
+:hover>.sub-div1-a{
+    transform: translatey(-10px);
+    text-shadow: 1px 1px 30px black;
+}
+.footer-1{
+    height: 50vh;
+    background-color: rgb(226, 222, 218);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+.footer-div1{
+    height: 50%;
+    width: 400px;
+}
+.svg{
+    height: 30px;
+    width: 30px;
+}
+.mob,.email{
+    display: flex;
+}
+.mob,.email>a{
+    color: black;
+}
+.mob>a{
+    color: black;
+}
+@media (max-width:680px){
+    image{
+        height: 10px;
+     }
+    .header-1{
+    height: 100vh;
+    width: 100%;
+    background-color: beige;
+     }
+     .header-nav{
+    height: 15%;
+    width: 99.4%;
+    background-color: aqua; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid black;   
+    border-radius: 20px;
+     }
+     .logo{
+    height: 100%;
+    width: 100px;
+    border-radius: 50%;
+     }
+     .nav-ul{
+    height: 90%;
+    width: 95%;
+    background-color: palegreen;
+    border-radius: 20px;
+    display: grid;
+    grid-template-columns: 20% 20% 20% ;
+    grid-template-rows: 40% ;
+    gap: 10px;
+    align-items: center;
+    justify-content: space-around;
+     }
+     .nav-ul>li>a{
+        color: black;
+     }
+     .main-class{
+    height: 85%;
+    background-color: rgb(218, 215, 215);
+    display: flex;
+    align-items: center;
+    text-align: center;
+    font-size: 50px;
+     }
+        .section-1{
+    height: 80vh;
+    width: 100%;
+    background-color: azure;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    }
+    .p-1{
+        text-align: center;
+    }
+    .div-1{
+        height: 90%;
+        width: 90%;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+    }
+    .section-1-div1{
+        height: 600px;
+        width: 600px;
+        font-size: larger;
+        line-height: 30px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: start;
+    }
+    .section-1-div2>img{
+        height: 250px;
+        width: 250px;
+        border-radius: 50%;
+    } 
+  .section-2{
+        height: 120vh;
+        background-color:beige;
+        display: flex;
+        flex-direction: column;
+        justify-content:space-around;
+        align-items: center;
+        /* gap: 10px; */
+    }
+    
+    .p-3{
+        font-style: oblique;
+        font-size: x-large;
+    }
+    .div-2{
+        height: 90%;
+        width: 100%;
+        display: grid;
+        grid-template-rows: 48% 48%;
+        grid-template-columns: 48% 48%;
+        gap: 5px;
+        justify-content: space-around;
+        align-items: center;  
+    }
+    .article{
+        height: 95%;
+        width: 90%;
+        display: flex;
+        align-items: center;
+        flex-direction: column;        
+    }
+    .article:hover{
+        border-radius: 50px;
+        transform: translatey(-30px);
+        box-shadow: 1px 1px 80px black;
+        /* display: grid;
+        gap: 10px; */
+    }
+    .top-div{
+        height: 38%;
+        width: 80%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: transparent;
+    }
+    :hover>.top-div{
+        color: black;
+        display: flex;
+        justify-content: center;
+       
+    }
+    .ul-2{
+        color: transparent;
+        font-size: 25px; 
+        list-style: none;
+        line-height: 40px;
+        text-align: center;
+    }
+    :hover>.top-div>.ul-2{
+        color: black;
+    }
+    .bottom-div{
+        height: 38%;
+        width: 80%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .image{
+        height: 100%;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 10px;
+    }
+    :hover>.bottom-div>.image{
+        margin: 0;
+    }
+    .bottom-h1{
+        text-align: center;
+    }
+    :hover>.bottom-div>.bottom-div-h1{
+        color: red;
+        margin-top: -285px;
+    }  
+     .sub-div1{
+       height: 190px;
+       width: 60%;
+       display: flex;
+       align-items: center;
+    }
+      .sub-div2{
+       height: 190px;
+       width: 60%;
+       display: flex;
+       align-items: center;
+       justify-content: end;
+    }  
+}
+
